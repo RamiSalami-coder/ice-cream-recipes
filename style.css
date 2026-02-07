@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* no page scrolling */
+}
+
+body {
+  background: #ddeeff;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* PHONE FRAME */
+.phone {
+  width: 390px;
+  height: 100%;
+  margin: 0 auto;
+  background: #f4faff;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* HEADER */
+header {
+  background: #4da6ff;
+  padding: 12px;
+}
+
+/* SEARCH */
+header input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* CLICKABLE LIST */
+.list {
+  background: white;
+  max-height: 220px;
+  overflow-y: auto;
+  border-bottom: 1px solid #ddd;
+}
+
+/* LIST BUTTONS */
+.list button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: white;
+  text-align: left;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+/* RECIPES SCROLL AREA */
+.recipes {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+/* RECIPE CARD */
+.recipe {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}

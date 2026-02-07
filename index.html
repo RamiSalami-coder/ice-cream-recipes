@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ice Cream Maker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="phone">
+    <header>
+      <input
+        type="text"
+        id="search"
+        placeholder="Search ice cream flavor..."
+        onkeyup="handleSearch(event)"
+      />
+    </header>
+
+    <div class="list" id="recipeList"></div>
+
+    <div class="recipes" id="recipes"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
